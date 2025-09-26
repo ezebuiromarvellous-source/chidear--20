@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">This<strong>survey form</strong> is used to gather the opinion of the audience about what they think about my business and the services it offers.</p>
+    <form id="survey-form">
+      <label id="number-label">Age</label>
+      <input required id="number" type="number" min="3" max="30" placeholder="eg.23"><br>
+      <label id="name-label">Name</label> 
+      <input required id="name" type="text" placeholder="eg. marvellous"><br>
+      <label id="email-label">Email</label>
+      <input required id="email" type="email" placeholder="marv@gmail"><br>
+      <p>Which option best describes your employment status at the moment?</p>
+      <select id="dropdown">
+        <option type="employed">Employed</option>
+        <option type="not-employed">Not Employed</option>
+        <option type="student">Student</option>
+        <option type="select one" selected>Select one</option>
+        </select>
+        <p>Would you recommend this business to your friends or family members?</P>
+        <label for="yes-option">Yes</label>
+        <input id="yes-option" type="radio" value="yes" name="recommend">
+        <label for="no-option">No</label>
+        <input id="no-option" type="radio" value="no" name="recommend"> 
+        <label for="maybe">Maybe</label>
+        <input id="maybe" type="radio" value="maybe" name="recommend"><br>
+        <p>Choose all that applies to you</p>
+        <label for="married">Married</label>
+        <input type="checkbox" value="married">
+        <label for="single">Single</label>
+        <input type="checkbox" value="single">
+        <label for="divorced">Divorced</label>
+        <input type="checkbox" value="divorced">
+        <label for="in-relationship">In Relationship</label><br>
+        <input type="checkbox" value="in-relationship">
+        <label for="other comments">Other Comments</label>
+        <textarea rows="10" columns="20"></textarea><br>
+        <button id="submit" type="submit">Submit</button>
+    </form>
+  </body>
+</html>v
